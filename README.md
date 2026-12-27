@@ -39,7 +39,7 @@ I am a genderfluid/gender apathic person!! so give me ANY pronouns :D basically 
 >
 >Ppl who don't support pet dreaming or age dreaming (or regressing)
 >
->Lady locket fictionkin doubles (yall might not really exist but i dont like doublesin specific cuz i gen feel like im the only real lady locket,,, dw I won't harass u tho if u r
+>Twinkins/doubles (Lady locket or Mr. Puzzles) or atleast dniud
 
 </details>
 
@@ -54,7 +54,7 @@ I am a genderfluid/gender apathic person!! so give me ANY pronouns :D basically 
 WIP
 ![1000003761](https://github.com/user-attachments/assets/8101ac9d-0856-42c6-8283-e6bf71b192f0)
 
->Lady Locket yumeshippers (ik yall don't rlly exist but still,,)
+>Lady Locket, Mr. Puzzles, or Wpnz yumeshippers
 
 >
 
