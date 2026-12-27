@@ -128,7 +128,7 @@ and other serious depressive topics as it can set me up to a bad mood! Also if u
 <img width="500" height="10" alt="1000003764" src="https://github.com/user-attachments/assets/40d1f600-57c0-40c8-ab7d-a3363d358ffc" />
 
 
-I'm also Alterhuman!! I'm specifically a therian and a Lady Locket fictkin!!(from Amygdala) ^.^ 
+I'm also Alterhuman!! I'm specifically a therian and a Lady Locket, Mr.Puzzles, and a Drakobloxxer fictkin!! ^.^ 
 I am also a furry and kemonomimi :3 
 
 <img width="500" height="10" alt="1000003764" src="https://github.com/user-attachments/assets/06acfe03-9215-4d26-9fa3-36a65f89b71c" />
